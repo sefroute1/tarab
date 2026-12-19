@@ -1,0 +1,615 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>راديو طرب — Radio Arab Tarab</title>
+<meta name="theme-color" content="#0a0908">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="راديو طرب">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="format-detection" content="telephone=no">
+<meta name="description" content="Radio Arab Tarab — stations de tarab et de classiques arabes, flux publics.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230a0908'/%3E%3Ccircle cx='32' cy='32' r='26' fill='none' stroke='%23c8a45c' stroke-width='1.5'/%3E%3Ccircle cx='32' cy='32' r='11' fill='%230e0b09' stroke='%23f0d79a' stroke-width='1.5'/%3E%3Ccircle cx='32' cy='32' r='3' fill='%23c8a45c'/%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#08070a;
+  --ink-2:#0e0c10;
+  --cream:#f4ecdc;
+  --cream-dim:rgba(244,236,220,.62);
+  --cream-faint:rgba(244,236,220,.34);
+  --brass:#c8a45c;
+  --brass-hi:#f0d79a;
+  --brass-lo:#8a6428;
+  --line:rgba(200,164,92,.20);
+  --line-soft:rgba(200,164,92,.10);
+  --err:#e0a09a;
+  --font-ar:"SF Arabic","Geeza Pro",-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;
+  --font-display:"Aref Ruqaa","SF Arabic","Geeza Pro",serif;
+  --font-latin:"Cormorant Garamond",Georgia,serif;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{
+  min-height:100dvh;
+  background:
+    radial-gradient(120% 60% at 50% -8%, rgba(200,164,92,.16) 0%, rgba(200,164,92,.05) 34%, rgba(8,7,10,0) 66%),
+    radial-gradient(80% 40% at 50% 108%, rgba(138,100,40,.12) 0%, rgba(8,7,10,0) 70%),
+    var(--ink);
+  color:var(--cream);
+  font-family:var(--font-ar);
+  font-size:16px;
+  line-height:1.55;
+  overflow-x:hidden;
+}
+body::before{
+  content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.05;
+  background-image:url("data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)'/%3E%3C/svg%3E");
+  mix-blend-mode:overlay;
+}
+.app{
+  position:relative;z-index:1;
+  max-width:460px;margin:0 auto;
+  padding:calc(env(safe-area-inset-top,0px) + 20px) 22px calc(env(safe-area-inset-bottom,0px) + 26px);
+}
+.masthead{text-align:center;margin-bottom:6px}
+.orn{display:flex;align-items:center;justify-content:center;gap:10px;margin:2px 0 14px}
+.orn i{display:block;height:1px;width:54px;background:linear-gradient(90deg,transparent,var(--line),transparent)}
+.orn b{width:5px;height:5px;background:var(--brass);transform:rotate(45deg);opacity:.85}
+.brand{
+  margin:0;
+  font-family:var(--font-display);
+  font-weight:700;
+  font-size:clamp(34px,10.5vw,46px);
+  line-height:1.18;
+  letter-spacing:.01em;
+  background:linear-gradient(176deg,var(--brass-hi) 0%,var(--brass) 46%,var(--brass-lo) 100%);
+  -webkit-background-clip:text;background-clip:text;
+  -webkit-text-fill-color:transparent;color:var(--brass);
+  filter:drop-shadow(0 2px 12px rgba(200,164,92,.16));
+}
+.brand-latin{
+  margin:2px 0 0;
+  font-family:var(--font-latin);
+  font-size:12.5px;letter-spacing:.34em;text-transform:uppercase;
+  color:var(--cream-faint);
+}
+.deck{margin-top:22px}
+.disc-wrap{display:flex;justify-content:center}
+.disc{
+  position:relative;width:min(62vw,236px);aspect-ratio:1;border-radius:50%;
+  background:
+    repeating-radial-gradient(circle at 50% 50%, rgba(255,255,255,.045) 0 1px, rgba(0,0,0,0) 1px 4px),
+    radial-gradient(circle at 34% 28%, #221b13 0%, #14100d 38%, #0b0909 72%, #100c0a 100%);
+  box-shadow:
+    0 0 0 1px rgba(200,164,92,.34),
+    0 0 0 7px rgba(200,164,92,.05),
+    0 26px 60px -22px rgba(0,0,0,.9),
+    inset 0 0 44px rgba(0,0,0,.9);
+  animation:spin 26s linear infinite;
+  animation-play-state:paused;
+  will-change:transform;
+}
+.disc.is-live{animation-play-state:running}
+@keyframes spin{to{transform:rotate(360deg)}}
+.disc::after{
+  content:"";position:absolute;inset:5.5%;border-radius:50%;
+  background:conic-gradient(from 210deg, rgba(240,215,154,.42), rgba(200,164,92,.08) 22%, rgba(240,215,154,.36) 47%, rgba(200,164,92,.06) 70%, rgba(240,215,154,.42));
+  -webkit-mask:radial-gradient(circle, transparent 63%, #000 64.5%, #000 100%);
+  mask:radial-gradient(circle, transparent 63%, #000 64.5%, #000 100%);
+  opacity:.85;
+}
+.disc-label{
+  position:absolute;inset:29%;border-radius:50%;
+  display:flex;align-items:center;justify-content:center;
+  background:radial-gradient(circle at 38% 32%, #17120c 0%, #0a0808 78%);
+  box-shadow:inset 0 0 0 1px rgba(200,164,92,.42), 0 0 26px rgba(200,164,92,.10);
+}
+.disc-label span{
+  font-family:var(--font-display);font-size:clamp(30px,9.4vw,40px);line-height:1;
+  background:linear-gradient(180deg,var(--brass-hi),var(--brass-lo));
+  -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;
+  transform:translateY(1px);
+}
+.now{text-align:center;margin-top:20px}
+.live{
+  display:inline-flex;align-items:center;gap:7px;margin:0 0 10px;
+  font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--cream-faint);
+  font-family:var(--font-latin);
+}
+.live .dot{width:6px;height:6px;border-radius:50%;background:var(--brass);opacity:.55;transition:opacity .3s,box-shadow .3s}
+.live.on .dot{opacity:1;box-shadow:0 0 0 4px rgba(200,164,92,.14);animation:pulse 2.4s ease-in-out infinite}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 3px rgba(200,164,92,.10)}50%{box-shadow:0 0 0 7px rgba(200,164,92,.02)}}
+.st-name{
+  margin:0;font-family:var(--font-display);font-weight:700;
+  font-size:clamp(24px,7vw,31px);line-height:1.3;color:var(--cream);
+}
+.st-meta{margin:6px 0 0;font-size:13px;color:var(--cream-dim);letter-spacing:.01em}
+.st-meta .sep{color:var(--line);margin:0 7px}
+.st-meta em{font-family:var(--font-latin);font-style:normal;letter-spacing:.08em;font-size:12.5px}
+
+.transport{display:flex;align-items:center;justify-content:center;gap:26px;margin-top:22px}
+.btn{
+  border:0;background:none;padding:0;margin:0;color:var(--cream);
+  display:inline-flex;align-items:center;justify-content:center;cursor:pointer;
+  transition:transform .14s ease,opacity .2s ease,background .2s ease;
+  -webkit-user-select:none;user-select:none;
+}
+.btn:active{transform:scale(.93)}
+.btn:focus-visible{outline:2px solid var(--brass);outline-offset:4px;border-radius:50%}
+.btn.ghost{width:46px;height:46px;border-radius:50%;color:var(--cream-dim)}
+.btn.ghost:active{color:var(--cream)}
+.btn.ghost svg{width:22px;height:22px;fill:currentColor}
+.btn.play{
+  width:76px;height:76px;border-radius:50%;
+  background:linear-gradient(168deg,#f3dca6 0%,var(--brass) 46%,#9c7532 100%);
+  color:#171007;
+  box-shadow:0 14px 34px -12px rgba(200,164,92,.55), inset 0 1px 0 rgba(255,255,255,.42);
+}
+.btn.play svg{width:30px;height:30px;fill:currentColor;transform:translateX(1.5px)}
+.btn.play.is-playing svg.play-ico{transform:none}
+.btn.play[disabled]{opacity:.45;cursor:default}
+.btn.play[disabled]:active{transform:none}
+.status{
+  min-height:44px;margin-top:16px;text-align:center;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;
+}
+.status .s-ar{margin:0;font-size:13.5px;color:var(--cream-dim);transition:color .25s}
+.status .s-fr{margin:0;font-size:11.5px;color:var(--cream-faint);font-family:var(--font-latin);letter-spacing:.06em}
+.status[data-state="error"] .s-ar{color:var(--err)}
+.status[data-state="error"] .s-fr{color:rgba(224,160,154,.6)}
+.status[data-state="idle"] .s-ar,.status[data-state="idle"] .s-fr{opacity:.75}
+.dots{display:inline-flex;gap:4px;align-items:flex-end;height:12px;margin-inline-start:2px}
+.dots i{width:3px;height:12px;border-radius:2px;background:var(--brass);opacity:.9;animation:bounce 1.05s ease-in-out infinite}
+.dots i:nth-child(2){animation-delay:.14s}
+.dots i:nth-child(3){animation-delay:.28s}
+@keyframes bounce{0%,100%{transform:scaleY(.3)}50%{transform:scaleY(1)}}
+.retry{
+  margin-top:2px;border:1px solid var(--line);background:rgba(200,164,92,.06);
+  color:var(--brass-hi);font-family:var(--font-ar);font-size:12.5px;
+  padding:7px 16px;border-radius:999px;cursor:pointer;
+}
+.retry:active{transform:scale(.96)}
+.volume{
+  display:flex;align-items:center;gap:12px;margin:6px auto 0;max-width:270px;
+  color:var(--cream-faint);
+}
+.volume svg{width:16px;height:16px;fill:currentColor;flex:none}
+.volume input{
+  -webkit-appearance:none;appearance:none;flex:1;height:22px;background:none;margin:0;
+}
+.volume input::-webkit-slider-runnable-track{height:2px;border-radius:2px;background:linear-gradient(90deg,rgba(244,236,220,.14) calc(100% - var(--fill,85%)),var(--brass) calc(100% - var(--fill,85%)))}
+.volume input::-webkit-slider-thumb{
+  -webkit-appearance:none;width:14px;height:14px;border-radius:50%;margin-top:-6px;
+  background:linear-gradient(180deg,var(--brass-hi),var(--brass));box-shadow:0 0 0 1px rgba(0,0,0,.5),0 2px 8px rgba(0,0,0,.6);
+}
+.volume input::-moz-range-track{height:2px;border-radius:2px;background:rgba(244,236,220,.14)}
+.volume input::-moz-range-progress{height:2px;border-radius:2px;background:var(--brass)}
+.volume input::-moz-range-thumb{width:14px;height:14px;border:0;border-radius:50%;background:var(--brass)}
+.volume.is-locked{opacity:.42}
+.volume.is-locked input{pointer-events:none}
+.vol-hint{display:none;margin:6px 0 0;text-align:center;font-size:11px;color:var(--cream-faint)}
+.vol-hint.show{display:block}
+.list{margin-top:34px}
+.list-head{
+  display:flex;align-items:baseline;gap:9px;margin:0 0 4px;
+  font-family:var(--font-display);font-weight:400;font-size:17px;color:var(--cream);
+}
+.list-head .count{
+  font-family:var(--font-ar);font-size:11px;color:var(--brass);
+  border:1px solid var(--line);border-radius:999px;padding:0 7px;line-height:17px;
+}
+.list-head em{
+  margin-inline-start:auto;font-family:var(--font-latin);font-style:normal;
+  font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--cream-faint);
+}
+ol.stations{list-style:none;margin:0;padding:0;border-top:1px solid var(--line-soft)}
+ol.stations li{
+  border-bottom:1px solid var(--line-soft);
+}
+.row{
+  width:100%;display:flex;align-items:center;gap:13px;padding:13px 4px;
+  background:none;border:0;text-align:right;color:inherit;font:inherit;cursor:pointer;
+  transition:background .2s;
+}
+.row:active{background:rgba(200,164,92,.05)}
+.row .num{
+  flex:none;width:20px;text-align:center;font-size:10.5px;color:var(--brass);
+  opacity:.5;font-variant-numeric:tabular-nums;
+}
+.row .body{flex:1;min-width:0}
+.row .ar{display:block;font-size:15.5px;color:var(--cream);line-height:1.35;transition:color .2s}
+.row .sub .sep{margin:0 5px;color:rgba(200,164,92,.35)}
+.row .sub{display:block;font-size:11.5px;color:var(--cream-faint);margin-top:1px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.row .eq{flex:none;display:none;align-items:flex-end;justify-content:center;gap:2.5px;height:13px;width:20px}
+.row .eq i{width:3px;background:var(--brass);border-radius:1.5px;animation:eq 1s ease-in-out infinite}
+.row .eq i:nth-child(1){height:40%;animation-delay:0s}
+.row .eq i:nth-child(2){height:100%;animation-delay:.18s}
+.row .eq i:nth-child(3){height:62%;animation-delay:.36s}
+@keyframes eq{0%,100%{transform:scaleY(.35)}50%{transform:scaleY(1)}}
+.row.is-active .ar{color:var(--brass-hi)}
+.row.is-active .num{display:none}
+.row.is-active .eq{display:flex}
+.row.is-loading .eq{display:flex;opacity:.5}
+.row.is-loading .eq i{animation-duration:1.5s;opacity:.75}
+.row.is-error .ar{color:var(--err)}
+footer{
+  margin-top:30px;text-align:center;
+  font-size:11px;line-height:1.7;color:var(--cream-faint);
+}
+footer .rule{display:block;width:34px;height:1px;margin:0 auto 12px;background:var(--line)}
+footer em{font-family:var(--font-latin);font-style:normal;letter-spacing:.04em}
+@media (max-width:340px){
+  .transport{gap:18px}
+  .btn.play{width:66px;height:66px}
+}
+@media (prefers-reduced-motion:reduce){
+  .disc{animation:none}
+  .dots i,.row .eq i,.live .dot{animation:none}
+}
+</style>
+</head>
+<body>
+<div class="app">
+
+  <header class="masthead">
+    <div class="orn" aria-hidden="true"><i></i><b></b><i></i></div>
+    <h1 class="brand">راديو طرب</h1>
+    <p class="brand-latin">Radio Arab Tarab</p>
+  </header>
+
+  <main class="deck">
+    <div class="disc-wrap">
+      <div class="disc" id="disc" aria-hidden="true">
+        <div class="disc-label"><span id="discInitial">ط</span></div>
+      </div>
+    </div>
+
+    <div class="now">
+      <p class="live" id="liveBadge"><span class="dot"></span><span id="liveText">En direct · بث مباشر</span></p>
+      <h2 class="st-name" id="stName">—</h2>
+      <p class="st-meta" id="stMeta">—</p>
+    </div>
+
+    <div class="transport">
+      <button class="btn ghost" id="prev" type="button" aria-label="المحطة السابقة / Station précédente">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.5 5.2v13.6L8.3 12zM6.2 5h2.3v14H6.2z"/></svg>
+      </button>
+      <button class="btn play" id="play" type="button" aria-label="تشغيل / Lecture">
+        <svg class="play-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7.5 4.6 19 12 7.5 19.4z"/></svg>
+        <svg class="pause-ico" viewBox="0 0 24 24" aria-hidden="true" style="display:none"><path d="M6.6 4.8h3.6v14.4H6.6zM13.8 4.8h3.6v14.4h-3.6z"/></svg>
+      </button>
+      <button class="btn ghost" id="next" type="button" aria-label="المحطة التالية / Station suivante">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.5 5.2v13.6L15.7 12zM15.5 5h2.3v14h-2.3z"/></svg>
+      </button>
+    </div>
+
+    <div class="status" id="status" data-state="idle" role="status" aria-live="polite">
+      <p class="s-ar" id="statusAr">اختر محطة وابدأ الاستماع</p>
+      <p class="s-fr" id="statusFr">Choisissez une station</p>
+    </div>
+
+    <div class="volume" id="volumeWrap">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.2h3.4L12 5.1v13.8L7.4 14.8H4zM15.3 8.6a4.7 4.7 0 0 1 0 6.8l-1.1-1.1a3.1 3.1 0 0 0 0-4.6zM17.9 6a8.4 8.4 0 0 1 0 12l-1.1-1.1a6.8 6.8 0 0 0 0-9.8z"/></svg>
+      <input id="vol" type="range" min="0" max="100" step="1" value="85" aria-label="مستوى الصوت / Volume">
+    </div>
+    <p class="vol-hint" id="volHint">مستوى الصوت من أزرار الهاتف · Volume avec les boutons du téléphone</p>
+
+    <section class="list">
+      <h3 class="list-head">المحطات <span class="count" id="stCount">8</span> <em>Stations</em></h3>
+      <ol class="stations" id="stations"></ol>
+    </section>
+
+    <footer>
+      <span class="rule"></span>
+      بث عام مباشر من محطات راديو حقيقية. لا تسجيل، لا تحميل، لا محتوى محفوظ.<br>
+      <em>Flux publics de vraies radios. Aucun enregistrement, aucun téléchargement.</em>
+    </footer>
+  </main>
+</div>
+
+<audio id="audio" preload="none" playsinline></audio>
+<noscript><p style="text-align:center;padding:20px;color:#f4ecdc">JavaScript مطلوب لتشغيل الراديو. / JavaScript requis pour la lecture.</p></noscript>
+<script>
+(function () {
+  'use strict';
+
+  var STATIONS = [
+    { ar: 'موزاييك طرب',   fr: 'Mosaïque FM Tarab',   cAr: 'تونس',      cFr: 'Tunisie',   br: '128 kbps',
+      url: 'https://radio.mosaiquefm.net/mosatarab' },
+    { ar: 'ميدي 1 طرب',    fr: 'Medi1 Tarab',         cAr: 'المغرب',    cFr: 'Maroc',     br: '128 kbps',
+      url: 'https://cdn.live.easybroadcast.io/medi1radio/Tarab' },
+    { ar: 'مدينة إف إم طرب', fr: 'Medina FM Tarab',    cAr: 'المغرب',    cFr: 'Maroc',     br: '128 kbps',
+      url: 'https://medinatarab.ice.infomaniak.ch/medinatarab-128.mp3' },
+    { ar: 'صوت الغد · طرب', fr: 'Sawt El Ghad Tarab', cAr: 'فلسطين',    cFr: 'Palestine', br: '128 kbps',
+      url: 'https://sawtelghad.org:7007/tarab' },
+    { ar: 'أم كلثوم',      fr: 'Oum Kalthoum',        cAr: 'بث رقمي',   cFr: 'Web',       br: '128 kbps',
+      url: 'https://stream.zeno.fm/zsgrfxg71s8uv' },
+    { ar: 'فيروز',         fr: 'Fairuz',              cAr: 'بث رقمي',   cFr: 'Web',       br: '128 kbps',
+      url: 'https://stream.zeno.fm/xkhnk4vee18uv' },
+    { ar: 'راديو طرب',     fr: 'Tarab Radio',         cAr: 'المغرب',    cFr: 'Maroc',     br: '128 kbps',
+      url: 'https://stream.zeno.fm/fy8achbq97zuv' },
+    { ar: 'ألزيك شرقي',    fr: 'Allzic Oriental',     cAr: 'فرنسا',     cFr: 'France',    br: '64 kbps AAC',
+      url: 'https://allzic33.ice.infomaniak.ch/allzic33.aac' }
+  ];
+
+  var audio     = document.getElementById('audio');
+  var disc      = document.getElementById('disc');
+  var discInit  = document.getElementById('discInitial');
+  var stName    = document.getElementById('stName');
+  var stMeta    = document.getElementById('stMeta');
+  var liveBadge = document.getElementById('liveBadge');
+  var statusBox = document.getElementById('status');
+  var sAr       = document.getElementById('statusAr');
+  var sFr       = document.getElementById('statusFr');
+  var btnPlay   = document.getElementById('play');
+  var icoPlay   = btnPlay.querySelector('.play-ico');
+  var icoPause  = btnPlay.querySelector('.pause-ico');
+  var btnPrev   = document.getElementById('prev');
+  var btnNext   = document.getElementById('next');
+  var volInput  = document.getElementById('vol');
+  var volWrap   = document.getElementById('volumeWrap');
+  var volHint   = document.getElementById('volHint');
+  var listEl    = document.getElementById('stations');
+  var countEl   = document.getElementById('stCount');
+
+  var state = 'idle';           // idle | connecting | playing | paused | error
+  var idx = 0;
+  var watchdog = null;
+  var rows = [];
+  var retryCount = 0;
+
+  function store(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+  function load(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
+
+  var saved = parseInt(load('tarab.station'), 10);
+  if (!isNaN(saved) && saved >= 0 && saved < STATIONS.length) idx = saved;
+
+  var isIOS = /iPad|iPhone|iPod/.test(navigator.userAgent) ||
+              (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+
+  /* ---------- rendering ---------- */
+
+  function buildList() {
+    var frag = document.createDocumentFragment();
+    STATIONS.forEach(function (s, n) {
+      var li = document.createElement('li');
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'row';
+      b.setAttribute('aria-label', s.ar + ' — ' + s.fr + ', ' + s.cFr);
+      b.innerHTML =
+        '<span class="eq" aria-hidden="true"><i></i><i></i><i></i></span>' +
+        '<span class="num">' + (n + 1) + '</span>' +
+        '<span class="body"><span class="ar"></span><span class="sub"></span></span>';
+      b.querySelector('.ar').textContent = s.ar;
+      b.querySelector('.sub').innerHTML = '<bdi></bdi><span class="sep">·</span><bdi></bdi><span class="sep">·</span><bdi></bdi>';
+      var subs = b.querySelectorAll('bdi');
+      subs[0].textContent = s.fr; subs[1].textContent = s.cAr; subs[2].textContent = s.br;
+      b.addEventListener('click', function () {
+        if (n === idx && (state === 'playing' || state === 'connecting')) { toggle(); return; }
+        tune(n);
+      });
+      li.appendChild(b);
+      frag.appendChild(li);
+      rows.push(b);
+    });
+    listEl.appendChild(frag);
+    countEl.textContent = STATIONS.length;
+  }
+
+  function paintStation() {
+    var s = STATIONS[idx];
+    stName.textContent = s.ar;
+    stMeta.innerHTML = '<em></em><span class="sep">·</span>' +
+      '<span></span><span class="sep">·</span><em></em>';
+    var ems = stMeta.querySelectorAll('em');
+    ems[0].textContent = s.fr;
+    ems[1].textContent = s.cFr;
+    stMeta.querySelector('span:not(.sep)').textContent = s.cAr;
+    discInit.textContent = s.ar.trim().charAt(0);
+    document.title = 'راديو طرب — ' + s.ar;
+    rows.forEach(function (r, n) {
+      r.classList.toggle('is-active', n === idx);
+      r.classList.remove('is-loading', 'is-error');
+      if (n === idx) r.setAttribute('aria-current', 'true');
+      else r.removeAttribute('aria-current');
+    });
+  }
+
+  function setState(next, ar, fr) {
+    state = next;
+    statusBox.setAttribute('data-state', next);
+    sAr.textContent = ar || '';
+    sFr.textContent = fr || '';
+    if (next === 'connecting') {
+      var d = document.createElement('span');
+      d.className = 'dots';
+      d.setAttribute('aria-hidden', 'true');
+      d.innerHTML = '<i></i><i></i><i></i>';
+      sAr.appendChild(document.createTextNode(' '));
+      sAr.appendChild(d);
+    }
+    if (next === 'error') {
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'retry';
+      b.textContent = 'أعد المحاولة · Réessayer';
+      b.addEventListener('click', function () { play(); });
+      statusBox.appendChild(b);
+    }
+    var playing = next === 'playing';
+    icoPlay.style.display = playing ? 'none' : '';
+    icoPause.style.display = playing ? '' : 'none';
+    btnPlay.classList.toggle('is-playing', playing);
+    btnPlay.setAttribute('aria-label', playing ? 'إيقاف مؤقت / Pause' : 'تشغيل / Lecture');
+    disc.classList.toggle('is-live', playing);
+    liveBadge.classList.toggle('on', playing);
+    rows.forEach(function (r, n) {
+      if (n !== idx) return;
+      r.classList.toggle('is-loading', next === 'connecting');
+      r.classList.toggle('is-error', next === 'error');
+      r.classList.remove('is-active');
+      r.classList.toggle('is-active', playing || next === 'connecting' || next === 'paused');
+    });
+  }
+
+  /* ---------- playback ---------- */
+
+  function clearWatchdog() { if (watchdog) { clearTimeout(watchdog); watchdog = null; } }
+
+  function mediaSession() {
+    if (!('mediaSession' in navigator) || !window.MediaMetadata) return;
+    var s = STATIONS[idx];
+    try {
+      navigator.mediaSession.metadata = new MediaMetadata({
+        title: s.ar,
+        artist: 'راديو طرب · Radio Arab Tarab',
+        album: s.fr + ' · ' + s.cFr
+      });
+    } catch (e) {}
+    var actions = {
+      play: function () { play(); },
+      pause: function () { pause(); },
+      stop: function () { pause(); },
+      previoustrack: function () { tune(idx - 1); },
+      nexttrack: function () { tune(idx + 1); }
+    };
+    Object.keys(actions).forEach(function (k) {
+      try { navigator.mediaSession.setActionHandler(k, actions[k]); } catch (e) {}
+    });
+  }
+
+  function play(bust) {
+    clearWatchdog();
+    var s = STATIONS[idx];
+    setState('connecting', 'جارٍ الاتصال بالمحطة', 'Connexion à la station');
+    var url = s.url;
+    if (bust || retryCount > 0) url += (url.indexOf('?') === -1 ? '?' : '&') + 't=' + Date.now();
+    try {
+      audio.src = url;
+      audio.load();
+    } catch (e) {}
+    var p = audio.play();
+    if (p && typeof p.catch === 'function') {
+      p.catch(function (err) {
+        if (err && err.name === 'AbortError') return;
+        fail('blocked');
+      });
+    }
+    watchdog = setTimeout(function () {
+      if (state === 'connecting') fail('timeout');
+    }, 15000);
+  }
+
+  function pause() {
+    clearWatchdog();
+    try { audio.pause(); } catch (e) {}
+    setState('paused', 'متوقف', 'En pause');
+  }
+
+  function fail() {
+    clearWatchdog();
+    try { audio.pause(); } catch (e) {}
+    setState('error', 'تعذّر تشغيل هذه المحطة. جرّب محطة أخرى.', 'Flux indisponible. Essayez une autre station.');
+  }
+
+  function tune(n) {
+    retryCount = 0;
+    idx = (n + STATIONS.length) % STATIONS.length;
+    store('tarab.station', idx);
+    paintStation();
+    mediaSession();
+    play();
+  }
+
+  function toggle() {
+    if (state === 'playing' || state === 'connecting') pause();
+    else { retryCount = 0; play(); }
+  }
+
+  /* ---------- audio events ---------- */
+
+  audio.addEventListener('playing', function () {
+    clearWatchdog();
+    retryCount = 0;
+    setState('playing', '', '');
+  });
+  audio.addEventListener('waiting', function () {
+    if (state !== 'playing') return;
+    setState('connecting', 'إعادة الاتصال بالبث', 'Reconnexion au flux');
+    clearWatchdog();
+    watchdog = setTimeout(function () {
+      if (state === 'connecting') fail();
+    }, 12000);
+  });
+  audio.addEventListener('stalled', function () {
+    if (state !== 'playing') return;
+    clearWatchdog();
+    watchdog = setTimeout(function () {
+      if (state === 'playing') fail();
+    }, 15000);
+  });
+  audio.addEventListener('error', function () {
+    if (state === 'idle') return;
+    fail();
+  });
+  audio.addEventListener('pause', function () {
+    if (state === 'error' || state === 'paused') return;
+    if (audio.ended) return;
+    setState('paused', 'متوقف', 'En pause');
+  });
+
+  /* ---------- controls ---------- */
+
+  btnPlay.addEventListener('click', function () {
+    if (state === 'playing' || state === 'connecting') pause();
+    else { retryCount = 0; play(); }
+  });
+  btnPrev.addEventListener('click', function () { tune(idx - 1); });
+  btnNext.addEventListener('click', function () { tune(idx + 1); });
+
+  function setVolume(v) {
+    v = Math.max(0, Math.min(100, v));
+    try { audio.volume = v / 100; } catch (e) {}
+    volInput.value = v;
+    volInput.style.setProperty('--fill', v + '%');
+    store('tarab.volume', v);
+  }
+  volInput.addEventListener('input', function () { setVolume(parseInt(volInput.value, 10)); });
+
+  document.addEventListener('keydown', function (e) {
+    if (e.target && /input|textarea/i.test(e.target.tagName)) return;
+    if (e.code === 'Space' || e.key === ' ') { e.preventDefault(); toggle(); }
+    else if (e.key === 'ArrowRight') tune(idx + 1);
+    else if (e.key === 'ArrowLeft') tune(idx - 1);
+  });
+
+  /* ---------- boot ---------- */
+
+  buildList();
+  paintStation();
+
+  var sv = parseInt(load('tarab.volume'), 10);
+  setVolume(isNaN(sv) ? 85 : sv);
+
+  if (isIOS) {
+    volWrap.classList.add('is-locked');
+    volInput.setAttribute('aria-disabled', 'true');
+    volHint.classList.add('show');
+  }
+
+  setState('idle', 'اختر محطة وابدأ الاستماع', 'Choisissez une station, puis appuyez sur lecture');
+  mediaSession();
+
+  window.__rt = { tune: tune, setState: setState, fail: fail, paint: paintStation, n: function () { return idx; } };
+  window.addEventListener('pagehide', function () { clearWatchdog(); });
+})();
+</script>
+</body>
+</html>
